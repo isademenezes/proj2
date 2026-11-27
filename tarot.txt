@@ -1,0 +1,38 @@
+Nome;Poder de Transformação;Velocidade de Ação;Mistério (Oculto);Força Cármica;Equilíbrio (Estabilidade)
+I - O Mago;80;85;80;40;60
+II - A Sacerdotisa;50;10;99;80;85
+III - A Imperatriz;70;60;60;50;80
+IV - O Imperador;60;30;20;60;95
+V - O Hierofante;40;20;75;70;80
+VI - Os Enamorados;70;50;50;80;65
+VII - O Carro;75;95;30;50;70
+VIII - A Força;65;40;40;50;90
+IX - O Eremita;50;10;85;70;75
+X - A Roda da Fortuna;90;90;70;100;30
+XI - A Justiça;60;40;30;95;100
+XII - O Enforcado;70;5;80;85;40
+XIII - A Morte;95;70;70;90;20
+XIV - A Temperança;60;30;60;60;100
+XV - O Diabo;80;60;70;90;15
+XVI - A Torre;98;85;40;95;5
+XVII - A Estrela;65;50;75;60;95
+XVIII - A Lua;50;30;95;75;20
+XIX - O Sol;90;80;30;50;85
+XX - O Julgamento;95;70;60;95;60
+XXI - O Mundo;100;60;80;80;100
+Pajem de Paus;40;70;30;20;50
+Cavaleiro de Paus;60;90;20;30;30
+Rainha de Paus;70;75;40;40;60
+Rei de Paus;75;80;30;50;70
+Pajem de Copas;30;40;60;30;55
+Cavaleiro de Copas;50;60;50;40;50
+Rainha de Copas;60;30;85;50;70
+Rei de Copas;65;40;75;50;80
+Pajem de Espadas;45;80;30;30;40
+Cavaleiro de Espadas;70;95;20;40;20
+Rainha de Espadas;75;60;40;60;50
+Rei de Espadas;80;70;30;60;65
+Pajem de Ouros;35;20;20;20;70
+Cavaleiro de Ouros;40;15;20;30;85
+Rainha de Ouros;55;25;30;40;90
+Rei de Ouros;60;30;25;50;95
