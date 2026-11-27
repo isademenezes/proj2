@@ -1,0 +1,18 @@
+Nome;Agilidade;Força;Intelecto;Presença;Vigor
+Agatha Volkomenn;45;30;90;80;50
+Gabriel Opspor;50;40;60;45;55
+Thiago Fritz;55;70;65;85;95
+Oliver;70;50;55;75;60
+Kaiser;65;85;50;70;90
+Erin Parker;80;45;60;90;35
+Alexsander Kothe;60;55;70;50;30
+Kenan Thomas;55;60;65;45;30
+Luciano Carvalho;50;65;60;60;70
+Fernando Carvalho;60;50;70;65;60
+Anthony Scelto;65;55;75;55;50
+Álvaro Augusto;55;60;70;60;55
+Joui Jouki;75;60;80;85;70
+Kian;70;75;100;100;95
+Elizabeth Webber;60;45;75;65;55
+Cesar Cohen;70;70;60;55;65
+Arthur Cervero;65;60;70;70;60
